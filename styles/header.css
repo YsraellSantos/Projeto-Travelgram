@@ -1,6 +1,6 @@
 header {
     padding-block: 32px;
-    font-family: var(--text-md);
+    font: var(--text-md);
 }
 
 header .container {
